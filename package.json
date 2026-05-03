@@ -1,0 +1,15 @@
+{
+  "name": "quasar",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "quasar": "node scripts/quasar.js",
+    "processar:inbox": "node scripts/processar-inbox.js",
+    "processar:inbox:ia": "node scripts/processar-inbox-ia.js",
+    "aplicar:plano": "node scripts/aplicar-plano.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.35.0"
+  }
+}
