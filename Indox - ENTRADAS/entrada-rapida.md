@@ -22,3 +22,5 @@ Minhas próximas tarefas são:
 - integração real com Anki (primeiro app agregado)
 - refinar instrucoes-do-agente.md nível avançado
 - melhorar a qualidade da saída da IA (muito impacto)
+
+Preciso ir ao médico as 10:00 dia 03/05/26

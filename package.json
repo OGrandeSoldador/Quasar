@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "quasar": "node scripts/quasar.js",
+    "atualizar:quasar": "node scripts/atualizar-quasar-codex.js",
     "processar:inbox": "node scripts/processar-inbox.js",
     "processar:inbox:ia": "node scripts/processar-inbox-ia.js",
     "aplicar:plano": "node scripts/aplicar-plano.js"

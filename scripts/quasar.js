@@ -14,7 +14,7 @@ const npmCommand = process.platform === "win32" ? "npm.cmd" : "npm";
 let currentMode = "indefinido";
 
 try {
-  require("dotenv").config({ path: path.join(rootDir, ".env"), quiet: true });
+  require("dotenv").config({ path: path.resolve(__dirname, "..", ".env"), quiet: true });
 } catch (error) {
   if (error.code !== "MODULE_NOT_FOUND") {
     throw error;
