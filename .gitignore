@@ -1,6 +1,2 @@
 .env
 node_modules/
-logs/
-*.local.md
-fontes/manuscritos/imagens/
-fontes/audio/arquivos-originais/

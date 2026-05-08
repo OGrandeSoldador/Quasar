@@ -1,0 +1,20 @@
+{
+  "source": "quasar",
+  "category": "tarefas",
+  "items": [
+    {
+      "type": "task",
+      "title": "Comprar arroz",
+      "description": "",
+      "dueDate": "2026-05-09",
+      "source": "quasar"
+    },
+    {
+      "type": "task",
+      "title": "Pagar a conta de luz",
+      "description": "",
+      "dueDate": "2026-05-10",
+      "source": "quasar"
+    }
+  ]
+}
